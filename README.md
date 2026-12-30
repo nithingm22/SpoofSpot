@@ -14,7 +14,6 @@ using Unicode analysis and rule-based detection.
 - Invisible character detection
 - Punycode encoding and decoding
 - Rule-based risk classification
-- Downloadable JSON analysis reports
 - Interactive security dashboard
 
 ## Technology Stack
@@ -23,7 +22,6 @@ using Unicode analysis and rule-based detection.
 - Streamlit
 - UnicodeData
 - IDNA
-- HTML and CSS
 
 ## Architecture
 
